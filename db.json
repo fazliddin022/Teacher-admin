@@ -1,0 +1,56 @@
+{
+  "teachers": [
+    {
+      "id": "1",
+      "stackId": "1",
+      "stackName": "Frontend",
+      "firstName": "Nurillo",
+      "lastName": "Suyunboyev",
+      "email": "nurillo@gmail.com",
+      "phone": "+998994683603"
+    },
+    {
+      "id": "2",
+      "stackId": "4",
+      "stackName": "Flutter",
+      "firstName": "Bekzod",
+      "lastName": "Muxtorov",
+      "email": "bek@gmail.com",
+      "phone": "+998994683603"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "stackId": "1",
+      "teacherId": "1",
+      "firstName": "Fazliddin",
+      "lastName": "Xakimjonov",
+      "age": "22",
+      "email": "fazliddin@gmail.com",
+      "phone": "+998900015064"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "1",
+      "name": "Frontend "
+    },
+    {
+      "id": "2",
+      "name": "Backend "
+    },
+    {
+      "id": "3",
+      "name": "QA"
+    },
+    {
+      "id": "4",
+      "name": "Flutter"
+    },
+    {
+      "id": "5",
+      "name": "SMM "
+    }
+  ]
+}
